@@ -2,7 +2,7 @@
 
 <p align="center">
   MS Computer Science @ Northeastern (Khoury) • BS CS & Math, Kansas State<br/>
-  Full-stack engineer who builds with AI • Looking for Summer/Fall 2027 SWE internships & co-ops
+  AI engineer focused on security • Looking for Summer 2027 internships & Fall 2027 co-ops
 </p>
 
 <p align="center">
@@ -16,31 +16,35 @@
 
 ### 👨‍💻 About
 
-I build software end-to-end: APIs, frontends, data pipelines, and the glue between them. A lot of it lately has an AI layer, but I keep the AI on a short leash. In my last project the LLM reads documents and writes sentences, and every number comes from tested code.
+I build AI systems end-to-end, and I keep the AI on a short leash. In Doublethink, the model that holds the secret never reads the web. In HeatSwitch, the LLM reads documents and writes sentences, and every number comes from tested code.
 
-I care about code that's boring to maintain. Clear boundaries, good tests, and systems that fail loudly instead of quietly.
+Before grad school I worked in a university SOC, so I tend to ask "how would someone break this?" early. I care about code that's boring to maintain: clear boundaries, good tests, and systems that fail loudly instead of quietly.
 
-**Right now:** MS CS at Northeastern, building SafeCommit (an AI-agent safety layer) with NU Launch Labs, and contributing to [Hack for LA](https://github.com/hackforla/website).
+**Right now:** MS CS at Northeastern, building SafeCommit (a safety layer that stops AI agents from taking destructive actions) with NU Launch Labs, and contributing to [Hack for LA](https://github.com/hackforla/website).
 
 ---
 
 ### 🧩 Selected Projects
 
-**🔥 [HeatSwitch](https://github.com/aayush24rai/heatswitch)** · [Live app](https://heatswitch-five.vercel.app) · [Demo](https://youtu.be/c6uy_ZNdKJ0)
-Tells Boston residents whether a heat pump actually saves them money. Upload a gas, electric, or oil bill, Claude reads it, and pure TypeScript does the math: yearly savings, Mass Save rebates, payback. 140+ unit and property-based tests, plus a ranking of 1,249 Boston buildings from the city's BERDO energy data. Built solo at Hackachusetts 2026.
-`Next.js` `TypeScript` `Claude API` `Zod` `Vitest`
+**🔐 [Doublethink](https://github.com/dudailia/hack1984)** · 🏆 1st Place, Most Startup-able, HACK1984 · [Demo](https://youtu.be/14i2ZpsT-Wo)
+An AI research agent that can't leak the confidential data it holds. A local model holds the secret and never reads the web, a cloud model reads the web and never sees the secret, and a fail-closed gate is the only process allowed on the network. Red-teamed with 40 prompt injection attacks: a standard agent leaked the secret in 2, Doublethink in 0. I built the gate, the hash-chained audit ledger, the network guard, the planner, and the orchestration loop.
+`Python` `Ollama` `Qwen3` `Claude API` `SQLite`
 
-**📚 [BookFlix](https://github.com/kroy2022/560-Project)** · Team project
-Full-stack digital library. Normalized SQL Server schema with ACID transactions over 2,000+ records, ASP.NET Core backend, React + TypeScript frontend with search, reviews, and auth.
-`C#` `ASP.NET Core` `SQL Server` `React` `TypeScript`
+**🔥 [HeatSwitch](https://github.com/aayush24rai/heatswitch)** · [Live app](https://heatswitch-five.vercel.app) · [Demo](https://youtu.be/c6uy_ZNdKJ0)
+Tells Boston residents whether a heat pump actually saves them money. Upload a gas, electric, or oil bill, Claude reads it, and pure TypeScript does the math: yearly savings, Mass Save rebates, payback. 144 unit and property-based tests, plus a ranking of 1,249 Boston buildings from the city's BERDO energy data. Built solo at Hackachusetts 2026.
+`Next.js` `TypeScript` `Claude API` `Zod` `Vitest`
 
 **🛡️ [LLMGuard](https://github.com/aayush24rai/llm-integrity-attestation)** · [Paper](https://github.com/aayush24rai/llm-integrity-attestation/blob/main/LLMGuard-Paper.pdf) · [Poster](https://github.com/aayush24rai/llm-integrity-attestation/blob/main/LLMGuard-Poster.pdf)
 Capstone research on catching tampering with a locally deployed LLM. Once a model is loaded, it's usually trusted blindly. LLMGuard is a layered design that pairs TPM + Linux IMA (load-time file integrity) with TEE-backed behavioral attestation (runtime), so each layer covers the other's blind spot. Includes a threat model, a comparison of five attestation approaches, and a 10-page IEEE-format paper.
 `Security` `TPM` `Linux IMA` `TEE` `LLMs`
 
-**🌾 [AguaCrop](https://github.com/aayush24rai/TAPS-2024-Hackathon)** · 🏆 1st Place, K-State TAPS Hackathon
-RAG chatbot that answers irrigation questions in plain language, plus Scikit-learn models on agricultural and weather data that drive irrigation schedules in a React dashboard. Built in 48 hours.
-`Python` `LangChain` `Scikit-learn` `Node.js` `React`
+**📋 [JobTrackr](https://github.com/aayush24rai/jobtrackr)** · Solo
+Kanban-style job application tracker with contacts and interview rounds per job. FastAPI + PostgreSQL backend with Alembic migrations, JWT access and refresh tokens, bcrypt password hashing, and per-IP rate limiting on login and signup. React frontend with drag-and-drop, deployed on Vercel and Railway.
+`FastAPI` `PostgreSQL` `SQLAlchemy` `React` `Tailwind`
+
+**🌾 AguaCrop** · 🏆 1st Place, K-State TAPS Hackathon
+Irrigation planner that combines three K-State field datasets with 7-day weather forecasts to compute each plot's optimal weekly irrigation, with a React + Chart.js dashboard and emailed PDF plans. Built by a team of 3 in 48 hours.
+`Python` `Flask` `React` `Chart.js`
 
 ---
 
@@ -54,11 +58,22 @@ RAG chatbot that answers irrigation questions in plain language, plus Scikit-lea
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
+**AI / ML**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
 **Backend & Data**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 **Frontend**
@@ -66,15 +81,9 @@ RAG chatbot that answers irrigation questions in plain language, plus Scikit-lea
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**AI / ML**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-**Tools**
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+**Security & Tools**
+![Suricata](https://img.shields.io/badge/Suricata-EF7F1A?style=for-the-badge)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
