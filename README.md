@@ -42,7 +42,7 @@ Tells Boston residents whether a heat pump actually saves them money. Upload a g
 Capstone research on catching tampering with a locally deployed LLM. Once a model is loaded, it's usually trusted blindly. LLMGuard is a layered design that pairs TPM + Linux IMA (load-time file integrity) with TEE-backed behavioral attestation (runtime), so each layer covers the other's blind spot. Includes a threat model, a comparison of five attestation approaches, and a 10-page IEEE-format paper.
 `Security` `TPM` `Linux IMA` `TEE` `LLMs`
 
-**📋 [JobTrackr](https://github.com/aayush24rai/jobtrackr)** · Solo
+**📋 [JobTrackr](https://github.com/aayush24rai/jobtrackr)** · Solo · [Live app](https://jobtrackr-amber.vercel.app/)
 Kanban-style job application tracker with contacts and interview rounds per job. FastAPI + PostgreSQL backend with Alembic migrations, JWT access and refresh tokens, bcrypt password hashing, and per-IP rate limiting on login and signup. React frontend with drag-and-drop, deployed on Vercel and Railway.
 `FastAPI` `PostgreSQL` `SQLAlchemy` `React` `Tailwind`
 
