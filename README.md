@@ -16,7 +16,7 @@
 
 ### 👨‍💻 About
 
-I build AI systems end-to-end, and I keep the AI on a short leash. In Doublethink, the model that holds the secret never reads the web. In HeatSwitch, the LLM reads documents and writes sentences, and every number comes from tested code.
+I build AI systems end-to-end, and I keep the AI on a short leash. In Doublethink, the model that holds the secret never reads the web. In SentinelDesk, the LLM drafts replies, but deterministic code decides what reaches a customer.
 
 Before grad school I worked in a university SOC, so I tend to ask "how would someone break this?" early. I care about code that's boring to maintain: clear boundaries, good tests, and systems that fail loudly instead of quietly.
 
@@ -29,6 +29,10 @@ Before grad school I worked in a university SOC, so I tend to ask "how would som
 **🔐 [Doublethink](https://github.com/dudailia/hack1984)** · 🏆 1st Place, Most Startup-able, HACK1984 · [Demo](https://youtu.be/14i2ZpsT-Wo)
 An AI research agent that can't leak the confidential data it holds. A local model holds the secret and never reads the web, a cloud model reads the web and never sees the secret, and a fail-closed gate is the only process allowed on the network. Red-teamed with 40 prompt injection attacks: a standard agent leaked the secret in 2, Doublethink in 0. I built the gate, the hash-chained audit ledger, the network guard, the planner, and the orchestration loop.
 `Python` `Ollama` `Qwen3` `Claude API` `SQLite`
+
+**🎫 [SentinelDesk](https://github.com/thaninbew/gdg-hackathon)** · 🏆 1st Place, GDG Boston x Northeastern Hackathon
+A local-first IT support copilot for English and German tickets: the LLM writes, code decides. Calibrated classifiers triage type, team and priority (90.5% recall on urgent incidents), a deterministic safety gate escalates risky tickets with a readable reason, Gemma 4 drafts replies locally, and every sentence is checked against retrieved past tickets before it can be sent. A label audit found Gemini agreed with the dataset's priority labels only 36% of the time. Red-teamed with 40 attacks: plain RAG let 27 through, SentinelDesk let 1. I built the backend integration and grounding checks. Built by a team of 4 in 6 hours.
+`Python` `scikit-learn` `ChromaDB` `Ollama` `Gemma` `FastAPI` `Next.js`
 
 **🔥 [HeatSwitch](https://github.com/aayush24rai/heatswitch)** · [Live app](https://heatswitch-five.vercel.app) · [Demo](https://youtu.be/c6uy_ZNdKJ0)
 Tells Boston residents whether a heat pump actually saves them money. Upload a gas, electric, or oil bill, Claude reads it, and pure TypeScript does the math: yearly savings, Mass Save rebates, payback. 144 unit and property-based tests, plus a ranking of 1,249 Boston buildings from the city's BERDO energy data. Built solo at Hackachusetts 2026.
@@ -60,6 +64,7 @@ Irrigation planner that combines three K-State field datasets with 7-day weather
 
 **AI / ML**
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
